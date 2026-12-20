@@ -243,3 +243,43 @@ nav a:hover {
         max-width: 90%;
     }
 }
+/* Official Cybercrime Help Section */
+
+#cyberHelp {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #f4f7fb;
+}
+
+#cyberHelp h2 {
+    color: #1d3557;
+    margin-bottom: 15px;
+}
+
+#cyberHelp .help-card {
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 450px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+#cyberHelp .help-card h3 {
+    color: #2457a6;
+}
+
+#cyberHelp .help-card a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 18px;
+    background-color: #2457a6;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+#cyberHelp .help-card a:hover {
+    background-color: #173b75;
+}
