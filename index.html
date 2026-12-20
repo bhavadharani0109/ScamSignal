@@ -1,0 +1,109 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScamSignal | Stay Safe Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <h2>ScamSignal</h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#searchSection">Awareness</a>
+       <a href="#aboutSection">About</a>
+       <a href="#">Login (Coming Soon)</a>
+    </nav>
+    <button id="languageButton">தமிழ்</button>
+</header>
+    <h1 id="mainHeading">Welcome to ScamSignal</h1>
+
+   <p id="tagline">Recognize the pattern before you respond.</p>
+   <h2 id="safetyHeading">Stay Alert. Stay Safe.</h2>
+
+    <p id="introText">
+        Explore suspicious message patterns
+        and learn how to stay safe online.
+    </p>
+
+   <button id="exploreButton" onclick="document.getElementById('searchSection').scrollIntoView({behavior:'smooth'})">
+    Explore Awareness
+</button>
+         
+<section class="about" id="aboutSection">
+    <h2 id="aboutHeading">What is ScamSignal?</h2>
+
+    <p id="aboutText">
+        ScamSignal helps people recognize suspicious
+        messages and understand common online scam patterns.
+    </p>
+
+    <p id="aboutSecondText">
+        Learn, stay aware, and make safer decisions online.
+    </p>
+</section>
+
+<section class="search-section" id="searchSection">
+    <h2 id="searchHeading">Search Scam Patterns</h2>
+
+    <p id="searchDescription">Search and learn about suspicious message patterns.</p>
+
+    <input
+        type="text"
+        id="searchInput"
+      placeholder="Enter a suspicious message keyword"
+
+    >
+
+   <button id="searchButton">Search</button>
+    <button id="clearButton">Clear</button>
+    <div id="searchResults"></div>
+</section>
+<section id="awarenessLibrary">
+    <h2>Scam Awareness Library</h2>
+    <p>Learn about common online scam patterns.</p>
+    <div class="awareness-card">
+    <h3>Bank Scam</h3>
+    <p>Learn how to identify suspicious bank-related messages.</p>
+</div>
+
+<div class="awareness-card">
+    <h3>Fake Job Scam</h3>
+    <p>Be careful of job offers asking for advance fees.</p>
+</div>
+
+<div class="awareness-card">
+    <h3>Lottery Scam</h3>
+    <p>Be cautious of unexpected prize messages.</p>
+</div>
+
+<div class="awareness-card">
+    <h3>OTP Scam</h3>
+    <p>Never share your OTP with anyone.</p>
+</div>
+</section>
+<section class="report-section">
+    <h2 id="reportHeading">Report a Suspicious Message</h2>
+
+    <p id="reportDescription">Share a suspicious message pattern to help others stay alert.</p>
+
+    <textarea
+        id="reportMessage"
+        placeholder="Describe the suspicious message pattern. Don't include personal details."
+    ></textarea>
+
+    <button id="reportButton">Submit Report</button>
+
+    <p id="reportResult"></p>
+    <div id="submittedReports"></div>
+</section>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

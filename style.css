@@ -1,0 +1,245 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+    text-align: center;
+}
+
+h1 {
+    color: #173b68;
+    margin-top: 100px;
+    font-size: 40px;
+}
+
+p {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+h2 {
+    margin-top: 35px;
+    color: #e05a36;
+}
+
+button {
+    margin-top: 30px;
+    padding: 14px 28px;
+    background-color: #173b68;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e05a36;
+}
+
+
+header {
+    background-color: #173b68;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: white;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #ffcc66;
+}
+
+.about {
+    background-color: white;
+    padding: 50px 20px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.about h2 {
+    color: #173b68;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #444;
+    line-height: 1.6;
+}
+
+.search-section {
+    background-color: #eaf1fa;
+    padding: 50px 20px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.search-section h2 {
+    color: #173b68;
+    margin-bottom: 15px;
+}
+
+.search-section input {
+    width: 60%;
+    padding: 14px;
+    margin-top: 20px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.search-section button {
+    margin-left: 10px;
+    margin-top: 20px;
+}
+#searchResults {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+#searchResults h3 {
+    color: #173b68;
+    margin-bottom: 10px;
+}
+
+#searchResults p {
+    color: #444;
+    font-size: 16px;
+}
+.report-section {
+    background-color: white;
+    padding: 50px 20px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.report-section h2 {
+    color: #173b68;
+    margin-bottom: 15px;
+}
+
+.report-section textarea {
+    width: 60%;
+    height: 120px;
+    padding: 15px;
+    margin-top: 20px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 16px;
+    resize: vertical;
+}
+
+.report-section button {
+    display: block;
+    margin: 20px auto;
+}
+
+#reportResult {
+    color: #173b68;
+    font-weight: bold;
+}
+.report-card {
+    background-color: #eaf1fa;
+    padding: 20px;
+    margin: 20px auto;
+    width: 60%;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.report-card h3 {
+    color: #173b68;
+    margin-bottom: 10px;
+}
+
+.report-card p {
+    color: #333;
+    word-wrap: break-word;
+}
+
+.report-card small {
+    color: #e05a36;
+    font-weight: bold;
+}
+#awarenessLibrary {
+    background-color: #f4f7fc;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+#awarenessLibrary h2 {
+    color: #173b68;
+    margin-bottom: 15px;
+}
+
+.awareness-card {
+    background-color: white;
+    width: 60%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.awareness-card h3 {
+    color: #173b68;
+}
+/* Mobile Responsive Design */
+@media screen and (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .awareness-card {
+        width: 90%;
+        margin: 15px auto;
+    }
+
+    .report-section textarea {
+        width: 90%;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    button {
+        max-width: 90%;
+    }
+}
